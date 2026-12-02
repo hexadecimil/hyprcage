@@ -1,5 +1,7 @@
 # hyprcage
 
+[![hyprcage MCP server](https://glama.ai/mcp/servers/hexadecimil/hyprcage/badges/score.svg)](https://glama.ai/mcp/servers/hexadecimil/hyprcage)
+
 A caged desktop for AI agents on Hyprland.
 
 When an agent needs a graphical application for itself, to test a UI, take
