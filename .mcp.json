@@ -1,7 +1,0 @@
-{
-  "mcpServers": {
-    "hyprcage": {
-      "command": "${CLAUDE_PLUGIN_ROOT}/bin/hyprcage-mcp"
-    }
-  }
-}

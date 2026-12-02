@@ -34,7 +34,7 @@ internal/config       config.toml
 internal/setup        installing cage with the human's authorisation
 internal/mcpserver    the MCP server
 internal/cli          the command line
-bin/, hooks/, skills/, .mcp.json, .claude-plugin/   the plugin
+bin/, hooks/, skills/, .claude-plugin/   the plugin
 install.sh, .github/  the installer and the release workflow
 tests/vm/             the VM test suite
 ```

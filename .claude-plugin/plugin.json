@@ -1,5 +1,10 @@
 {
   "name": "hyprcage",
   "version": "0.3.0",
-  "description": "A caged desktop for AI agents on Hyprland: a virtual screen the agent can drive without touching the human's desktop."
+  "description": "A caged desktop for AI agents on Hyprland: a virtual screen the agent can drive without touching the human's desktop.",
+  "mcpServers": {
+    "hyprcage": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/bin/hyprcage-mcp"
+    }
+  }
 }

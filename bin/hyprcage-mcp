@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# MCP launcher shipped in the plugin (.mcp.json points here): finds hyprcage,
+# MCP launcher shipped in the plugin (plugin.json points here): finds hyprcage,
 # installs it on the first run, updates it when the plugin moved to a newer
 # release, then serves MCP on stdio. The plugin's version pins the release,
 # so plugin and binary evolve together. A binary built from source ("dev")
